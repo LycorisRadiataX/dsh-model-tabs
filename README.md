@@ -18,7 +18,7 @@
 ## 环境要求
 
 - Node.js ≥ 20
-- DSH `>=0.2.2-rc.1`
+- DSH `^0.3.0-rc.2`
 - `web` 或 `desktop`；headless / TUI 没有 composer，不会显示
 
 ## 安装
@@ -30,7 +30,7 @@
 dsh plugin --profile <profile> add @lycorisradiatax/dsh-model-tabs
 
 # 或安装本地 tgz
-dsh plugin --profile <profile> add ./lycorisradiatax-dsh-model-tabs-0.2.1.tgz
+dsh plugin --profile <profile> add ./lycorisradiatax-dsh-model-tabs-0.2.2.tgz
 dsh --profile <profile> --dump-config | grep model-tabs
 dsh --profile <profile>
 ```

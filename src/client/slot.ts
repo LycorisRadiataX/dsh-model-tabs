@@ -9,9 +9,9 @@
  * slot registry. It carries no runtime code and is not part of the public
  * `.d.ts` surface.
  */
-import type {} from '@deepseek-ai/dsh-client-ui-slots'
+import type {} from '@deepseek-ai/dsh-client-ui-slots/client'
 
-declare module '@deepseek-ai/dsh-client-ui-slots' {
+declare module '@deepseek-ai/dsh-client-ui-slots/client' {
   interface SlotMap {
     'conversation.input.model': {
       kind: 'single'

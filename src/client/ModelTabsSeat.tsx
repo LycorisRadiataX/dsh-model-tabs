@@ -16,8 +16,8 @@ import type {
   ModelCatalogModel,
   ModelProviderGroup,
   ModelReasoningEffort,
-  ModelSelection,
-} from '@deepseek-ai/dsh-api-session-controller/types'
+} from '@deepseek-ai/dsh-api-settings-controller/types'
+import type { ModelSelection } from '@deepseek-ai/dsh-api-session-controller/types'
 import type {
   ModelDirectoryState,
   ModelSelectInjected,

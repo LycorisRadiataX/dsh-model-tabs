@@ -18,7 +18,7 @@
 ## 环境要求
 
 - Node.js ≥ 20
-- DSH `>=0.2.2-rc.1 <0.3.0-0`
+- DSH `>=0.2.2-rc.1`
 - `web` 或 `desktop`；headless / TUI 没有 composer，不会显示
 
 ## 安装

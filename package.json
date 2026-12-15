@@ -1,6 +1,6 @@
 {
   "name": "@lycorisradiatax/dsh-model-tabs",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Tabbed model picker for the DeepSeek Harness composer: one tab per provider, independent scrolling, cross-provider search and reasoning-effort chips.",
   "repository": {
     "type": "git",

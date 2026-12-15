@@ -30,7 +30,7 @@
 dsh plugin --profile <profile> add @lycorisradiatax/dsh-model-tabs
 
 # 或安装本地 tgz
-dsh plugin --profile <profile> add ./lycorisradiatax-dsh-model-tabs-0.2.0.tgz
+dsh plugin --profile <profile> add ./lycorisradiatax-dsh-model-tabs-0.2.1.tgz
 dsh --profile <profile> --dump-config | grep model-tabs
 dsh --profile <profile>
 ```
